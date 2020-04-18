@@ -1,7 +1,25 @@
 # dotnet CLI
 
+Assumes all commands typed from EmptoolRoot
+
+The resulting directory structure should look like:
+
+C:\...\EmptoolRoot
+├───Emptool.Loggers
+│   ├───Emptool.Loggers
+│   └───Emptool.Loggers.Tests
+└───Emptool.Loggers.wiki
+    └───development-notes
+
+## Clone
+
+git clone https://github.com/ongzhixian/Emptool.Loggers.git ./Emptool.Loggers
+
 ## Solution
 
+Note: Command to be typed from EmptoolRoot
+
+C:\...\EmptoolRoot
 dotnet new sln -o Emptool.Loggers
 
 ## Projects
@@ -9,6 +27,7 @@ dotnet new sln -o Emptool.Loggers
 1.  Emptool.Loggers     (class library)
 2.  Csi.Loggers.Tests   (Nunit tests)
 
+Commands to be typed from EmptoolRoot\Emptool.Loggers
 
 dotnet new classlib -o Emptool.Loggers
 dotnet sln Emptool.Loggers.sln add Emptool.Loggers/Emptool.Loggers.csproj
